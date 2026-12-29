@@ -1,5 +1,9 @@
-local inv = {peripheral.find("inventory")}
+local inv = { peripheral.find("inventory") }
 
-for index, i in ipairs(inv[0].list()) do
-    print (i)
+if #inv == 0 then
+    error("Инвентари не найдены")
+end
+
+for slot, item in pairs(inv[1].list()) do
+    print(slot, item.name, item.count)
 end
