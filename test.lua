@@ -1,5 +1,5 @@
 local inv = {peripheral.find("inventory")}
 
-for i, s in ipairs(inv) do
-    print(table.concat(peripheral.getMethods(peripheral.getName(s), ", "), ", "))
+for index, i in ipairs(inv[0].list()) do
+    print (i)
 end
