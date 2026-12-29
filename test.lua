@@ -4,6 +4,4 @@ if #inv == 0 then
     error("Инвентари не найдены")
 end
 
-for slot, item in pairs(inv[1].list()) do
-    print(slot, item.name, item.count)
-end
+inv[1].pushItems(peripheral.getName(inv[2]), 1, 1, 1)
